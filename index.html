@@ -18,7 +18,7 @@
         <header class="border-b-1 border-gray-400">
             <div class="content-section max-w-6xl mx-auto px-4 mb-4">
     
-                <div class="header-section mt-10 flex items-center justify-between border">
+                <div class="header-section mt-5 flex items-center justify-between">
                     <div class="header-logo flex items-center gap-8 ">
                         <h2 class="text-[26px] bg-[linear-gradient(45deg,#6d5bf0_50%,#9037eb_50%)]
                          bg-clip-text text-transparent font-semibold">
@@ -42,8 +42,8 @@
         </header>
 
         <div class="img-gen-section h-[100vh] w-full bg-[#f9fafb]">
-            <div class="img-gen-content flex items-center justify-between max-w-6xl mx-auto px-4 pt-10 border">
-                <div class="prompt-section p-5 border border-gray-200 rounded-xl bg-white">
+            <div class="img-gen-content max-w-6xl flex gap-6 mx-auto px-4 pt-10">
+                <div class="prompt-section p-5 h-100 border border-gray-200 rounded-xl bg-white">
                     <h1 class="text-[20px] font-semibold">Create Your Image</h1>
                     <p class="mt-1 text-[14px] text-gray-500">Describe what you want to generate</p>
                     <div class="prompt-box mt-5">
@@ -51,11 +51,27 @@
                         <textarea name="" id="" rows="6" class="border w-85 rounded-xl mt-3 bg-black text-gray-400 p-3 text-[14px]" 
                         placeholder="Type your prompt..."></textarea>
                     </div>
+
+                    <div class="generate-btn mt-8">
+                        <button class="border w-full p-3 bg-[#6662F0] bg-gradient-to-b 
+                            from-[#6662F0] to-[#9036EA] text-white font-semibold text-[16px] cursor-pointer rounded-xl">
+                            Generate Image</button>
+                    </div>
                 </div>
 
-                <div class="img-gen-section">
-                    <div class="bg-red-200 border py-5">
+                <div class="img-gen-section bg-white border border-gray-200 rounded-xl p-5 w-full">
+                    <div class="heading-btn flex items-center justify-between">
+                        <div class="head">
+                            <h1 class="text-[18px] font-semibold">Generated Image</h1>
+                        </div>
+                        <div class="down-btn">
+                            <button class="border border-gray-400 cursor-pointer py-2 px-4 rounded-lg text-[14px]"> 
+                                <i class="fa-solid fa-download"></i> Download</button>
+                        </div>
+                    </div>
 
+                    <div class="generate-image-section mt-6">
+                        <img src="moutain.jpg" alt="" class="rounded-lg">
                     </div>
                 </div>
 
