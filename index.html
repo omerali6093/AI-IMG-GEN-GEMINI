@@ -15,28 +15,50 @@
 <body>
 
     <main>
-        <div class="content-section max-w-6xl mx-auto px-4 border">
-
-            <div class="header-section mt-10 flex items-center justify-between">
-                <div class="header-logo flex items-center gap-8 ">
-                    <h2>ImageGen AI</h2>
-                </div>
-
-                <div class="nav-section list-none flex items-center gap-6">
-                    <li>Home</li>
-                    <li>Services</li>
-                    <li>Packages</li>
-                    <div class="btns flex items-center gap-2">
-                        <button>Signup</button>
-                        <button>Login</button>
+        <header class="border-b-1 border-gray-400">
+            <div class="content-section max-w-6xl mx-auto px-4 mb-4">
+    
+                <div class="header-section mt-10 flex items-center justify-between border">
+                    <div class="header-logo flex items-center gap-8 ">
+                        <h2 class="text-[26px] bg-[linear-gradient(45deg,#6d5bf0_50%,#9037eb_50%)]
+                         bg-clip-text text-transparent font-semibold">
+                         ImageGen AI
+                        </h2>
+                    </div>
+    
+                    <div class="nav-section list-none flex items-center gap-6">
+                        <li class="cursor-pointer">Home</li>
+                        <li class="cursor-pointer">Services</li>
+                        <li class="cursor-pointer">Packages</li>
+                        <div class="btns flex items-center gap-3">
+                            <button class="rounded-xl text-[14px] font-semibold py-2 px-4  bg-[#6662F0] bg-gradient-to-b 
+                            from-[#6662F0] to-[#9036EA] text-white">Signup</button>
+                            <button class="rounded-xl text-[14px] font-semibold px-6 py-2 bg-[#6662F0] bg-gradient-to-b 
+                            from-[#6662F0] to-[#9036EA] text-white">Login</button>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
+        </header>
 
-        <div class="img-gen-section bg-red-100">
-            <div class="img-gen-content max-w-6xl mx-auto px-4">
-                <h2>HELLO</h2>
+        <div class="img-gen-section h-[100vh] w-full bg-[#f9fafb]">
+            <div class="img-gen-content flex items-center justify-between max-w-6xl mx-auto px-4 pt-10 border">
+                <div class="prompt-section p-5 border border-gray-200 rounded-xl bg-white">
+                    <h1 class="text-[20px] font-semibold">Create Your Image</h1>
+                    <p class="mt-1 text-[14px] text-gray-500">Describe what you want to generate</p>
+                    <div class="prompt-box mt-5">
+                        <h3 class="text-[16px]">Prompt</h3>
+                        <textarea name="" id="" rows="6" class="border w-85 rounded-xl mt-3 bg-black text-gray-400 p-3 text-[14px]" 
+                        placeholder="Type your prompt..."></textarea>
+                    </div>
+                </div>
+
+                <div class="img-gen-section">
+                    <div class="bg-red-200 border py-5">
+
+                    </div>
+                </div>
+
             </div>
         </div>
 
